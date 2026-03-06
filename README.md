@@ -39,8 +39,8 @@ These markdown documents can be directly adapted for real-world projects. Simply
 *Senior Software Quality Assurance Engineer*
 
 - **LinkedIn**: [linkedin.com/in/talha-khan-khattak/](https://www.linkedin.com/in/talha-khan-khattak/)
-- **Email**: Talhakhattak101@gmail.com
+- **Email**: talha10101@gmail.com
 - **WhatsApp**: +92 349 457 8579
-- **GitHub**: [@talhakhattak](https://github.com/talhakhattak)
+- **GitHub**: [@talha10](https://github.com/talha10)
 
 *Produced as part of a comprehensive Quality Assurance Portfolio demonstrating real-world QA capabilities across manual and technical testing domains.*
